@@ -229,8 +229,8 @@ private final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate
         guard let snapshot = latestSnapshot, let assessment = latestAssessment else {
             summaryItem.title = localized("Reading memory...", "正在读取内存...")
             availableItem.title = localized("Available: --", "可用：--")
-            wiredItem.title = localized("Wired Memory: --", "固定内存：--")
-            compressedItem.title = localized("Compressed Memory: --", "压缩内存：--")
+            wiredItem.title = localized("Wired: --", "固定内存：--")
+            compressedItem.title = localized("Compressed: --", "压缩内存：--")
             swapUsedItem.title = localized("Swap Used: --", "交换使用：--")
             swapActivityItem.title = localized("Swap Writes: --", "交换写入：--")
             stateItem.title = localized("Memory State: --", "内存状态：--")
@@ -387,11 +387,11 @@ private final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate
             "可用：\(formatBytes(snapshot.available))"
         )
         wiredItem.title = localized(
-            "Wired Memory: \(formatBytes(snapshot.wired))",
+            "Wired: \(formatBytes(snapshot.wired))",
             "固定内存：\(formatBytes(snapshot.wired))"
         )
         compressedItem.title = localized(
-            "Compressed Memory: \(formatBytes(snapshot.compressed))",
+            "Compressed: \(formatBytes(snapshot.compressed))",
             "压缩内存：\(formatBytes(snapshot.compressed))"
         )
         swapUsedItem.title = localized(

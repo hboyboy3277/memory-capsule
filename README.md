@@ -6,7 +6,7 @@
 
 A tiny native macOS menu bar monitor that warns you when memory pressure turns into real swap activity.
 
-![Memory Capsule preview](docs/preview.svg)
+![Memory Capsule demo](docs/demo.gif)
 
 Memory Capsule keeps the menu bar simple: it shows memory usage as a compact capsule, but it does not panic just because memory usage is high. The warning color changes only when macOS starts writing memory out through pageout/swap activity.
 
@@ -77,7 +77,6 @@ make clean
 
 ## Roadmap
 
-- Real screenshots and a short demo GIF.
 - Signed and notarized release builds.
 - GitHub Releases with downloadable `.zip` packages.
 - Historical memory pressure chart.
