@@ -34,27 +34,39 @@ The percentage is still shown because it is useful context. The alert color is b
 - Built-in Simplified Chinese UI: choose `Language -> 简体中文` from the menu.
 - Per-user LaunchAgent install for automatic startup after login.
 
-## Requirements
+## Install
+
+- macOS 13 or later
+
+Download the latest `Memory-Capsule-*.dmg` from [Releases](https://github.com/hboyboy3277/memory-capsule/releases), open it, and drag `Memory Capsule.app` into `Applications`.
+
+The release build does not require Xcode or command line tools.
+
+> The first releases are not notarized yet. If macOS blocks the app, right-click `Memory Capsule.app`, choose `Open`, then confirm once.
+
+## Development
+
+Requirements:
 
 - macOS 13 or later
 - Xcode command line tools
 
-## Install
-
-Clone the repository, then run:
-
-```sh
-make install
-```
-
-This builds the app, installs it to `~/Applications/Memory Capsule.app`, and starts it with a per-user LaunchAgent.
-
-## Development
-
-Build:
+Build from source:
 
 ```sh
 make build
+```
+
+Package a release build:
+
+```sh
+make package
+```
+
+Install a local development build:
+
+```sh
+make install
 ```
 
 Run temporarily:
@@ -78,7 +90,6 @@ make clean
 ## Roadmap
 
 - Signed and notarized release builds.
-- GitHub Releases with downloadable `.zip` packages.
 - Historical memory pressure chart.
 - More configurable thresholds and notification behavior.
 - Optional advanced view for swap, compression, and page activity.

@@ -1,7 +1,10 @@
-.PHONY: build run install uninstall clean
+.PHONY: build package run install uninstall clean
 
 build:
 	./scripts/build.sh
+
+package:
+	./scripts/package.sh
 
 run: build
 	open -n "./build/Memory Capsule.app"
@@ -13,4 +16,4 @@ uninstall:
 	./scripts/uninstall.sh
 
 clean:
-	rm -rf ./build
+	rm -rf ./build ./dist
