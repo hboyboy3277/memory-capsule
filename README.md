@@ -36,17 +36,24 @@ The percentage is still shown because it is useful context. The alert color is b
 
 ## Install
 
-- macOS 13 or later
+Requires macOS 13 or later.
 
-Download the latest `Memory-Capsule-*.dmg` from [Releases](https://github.com/hboyboy3277/memory-capsule/releases), open it, and drag `Memory Capsule.app` into `Applications`.
+1. Download the latest `Memory-Capsule-*.dmg` from [Releases](https://github.com/hboyboy3277/memory-capsule/releases).
+2. Open the DMG.
+3. Drag `Memory Capsule.app` into `Applications`, then open it.
 
-The release build does not require Xcode or command line tools.
+No Xcode or command line tools are needed to install the app.
 
 > The first releases are not notarized yet. If macOS blocks the app, right-click `Memory Capsule.app`, choose `Open`, then confirm once.
 
 ## Development
 
-Requirements:
+Most people can ignore this section. It is only for building the app from source.
+
+<details>
+<summary>Build from source</summary>
+
+Developer requirements:
 
 - macOS 13 or later
 - Xcode command line tools
@@ -86,6 +93,8 @@ Clean build output:
 ```sh
 make clean
 ```
+
+</details>
 
 ## Roadmap
 
