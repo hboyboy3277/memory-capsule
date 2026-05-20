@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">Memory Capsule preview</title>
+  <desc id="desc">A mock macOS menu bar preview of Memory Capsule showing a compact green memory capsule and menu details.</desc>
+  <defs>
+    <linearGradient id="wallpaper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10251f"/>
+      <stop offset="0.48" stop-color="#233540"/>
+      <stop offset="1" stop-color="#4f5a37"/>
+    </linearGradient>
+    <linearGradient id="menubar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7f7f4" stop-opacity="0.92"/>
+      <stop offset="1" stop-color="#e8ebe7" stop-opacity="0.86"/>
+    </linearGradient>
+    <linearGradient id="capsule" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#44d172"/>
+      <stop offset="1" stop-color="#1fa85a"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="680" rx="32" fill="url(#wallpaper)"/>
+
+  <g opacity="0.24">
+    <path d="M0 512 C160 430 264 545 410 472 C568 393 638 210 808 248 C954 281 1000 438 1200 346 L1200 680 L0 680 Z" fill="#9ac7a7"/>
+    <path d="M0 585 C230 502 348 624 526 532 C706 438 787 304 972 372 C1078 411 1133 469 1200 426 L1200 680 L0 680 Z" fill="#d5d6a7"/>
+  </g>
+
+  <rect x="24" y="24" width="1152" height="46" rx="14" fill="url(#menubar)"/>
+  <text x="54" y="54" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="19" font-weight="600" fill="#202722">Memory Capsule</text>
+  <text x="236" y="54" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="17" fill="#38433d">File</text>
+  <text x="294" y="54" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="17" fill="#38433d">Edit</text>
+  <text x="1012" y="54" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="17" fill="#38433d">Wed 18:52</text>
+
+  <g transform="translate(904 34)">
+    <rect x="0" y="0" width="68" height="24" rx="12" fill="#14231c" opacity="0.22"/>
+    <rect x="2" y="2" width="64" height="20" rx="10" fill="url(#capsule)"/>
+    <rect x="7" y="5" width="44" height="4" rx="2" fill="#ffffff" opacity="0.33"/>
+    <text x="34" y="17" text-anchor="middle" font-family="Menlo, 'SF Mono', monospace" font-size="12" font-weight="700" fill="#ffffff">68%</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="756" y="86" width="342" height="392" rx="18" fill="#fbfbf8" opacity="0.96"/>
+    <rect x="756" y="86" width="342" height="392" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.72"/>
+
+    <text x="786" y="132" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="24" font-weight="700" fill="#1f2925">Memory Capsule</text>
+    <text x="786" y="164" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" fill="#5c6863">Swap-aware memory alerts</text>
+
+    <line x1="786" y1="190" x2="1068" y2="190" stroke="#d8ded9"/>
+
+    <text x="786" y="226" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="17" fill="#1f2925">Used</text>
+    <text x="1068" y="226" text-anchor="end" font-family="Menlo, 'SF Mono', monospace" font-size="16" fill="#1f2925">10.9 GB / 16.0 GB</text>
+
+    <text x="786" y="264" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="17" fill="#1f2925">Available</text>
+    <text x="1068" y="264" text-anchor="end" font-family="Menlo, 'SF Mono', monospace" font-size="16" fill="#1f2925">5.1 GB</text>
+
+    <text x="786" y="302" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="17" fill="#1f2925">Swap Used</text>
+    <text x="1068" y="302" text-anchor="end" font-family="Menlo, 'SF Mono', monospace" font-size="16" fill="#1f2925">0 B</text>
+
+    <text x="786" y="340" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="17" fill="#1f2925">Swap Writes</text>
+    <text x="1068" y="340" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="16" fill="#237447">Idle</text>
+
+    <line x1="786" y1="365" x2="1068" y2="365" stroke="#d8ded9"/>
+
+    <g transform="translate(786 390)">
+      <circle cx="11" cy="11" r="8" fill="#25b55f"/>
+      <text x="32" y="17" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="17" font-weight="600" fill="#1f2925">Normal</text>
+    </g>
+
+    <text x="786" y="446" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="15" fill="#66736d">Language</text>
+    <text x="1068" y="446" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="15" fill="#66736d">English / 简体中文</text>
+  </g>
+
+  <g transform="translate(96 184)">
+    <text x="0" y="0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="64" font-weight="800" fill="#ffffff">Memory Capsule</text>
+    <text x="0" y="48" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="24" fill="#eef4ec">A menu bar memory monitor that waits for real swap activity before warning you.</text>
+
+    <g transform="translate(0 100)">
+      <rect width="154" height="40" rx="20" fill="#25b55f"/>
+      <text x="77" y="27" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="16" font-weight="700" fill="#ffffff">Normal</text>
+      <rect x="174" width="178" height="40" rx="20" fill="#f29d38"/>
+      <text x="263" y="27" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="16" font-weight="700" fill="#ffffff">Swap active</text>
+      <rect x="372" width="220" height="40" rx="20" fill="#e34d45"/>
+      <text x="482" y="27" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="16" font-weight="700" fill="#ffffff">Sustained swapping</text>
+    </g>
+  </g>
+</svg>

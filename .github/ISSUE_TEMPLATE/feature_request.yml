@@ -1,0 +1,41 @@
+name: Feature request
+description: Suggest an idea for Memory Capsule.
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing an idea. Small, focused improvements are especially welcome.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      placeholder: "What problem would this solve?"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      placeholder: "Describe the behavior or UI you would like to see."
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      placeholder: "Any other designs or workflows you considered?"
+    validations:
+      required: false
+  - type: dropdown
+    id: contribution
+    attributes:
+      label: Would you like to help implement it?
+      options:
+        - "Yes"
+        - "Maybe"
+        - "No"
+    validations:
+      required: false
